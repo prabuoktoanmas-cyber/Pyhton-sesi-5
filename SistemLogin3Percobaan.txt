@@ -1,4 +1,4 @@
-pw_benar = "CikalCibolangKaler"
+pw_benar = "AnmasLembursitu"
 percobaan = 0
 
 while percobaan < 3:
